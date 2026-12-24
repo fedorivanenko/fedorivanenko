@@ -1,11 +1,7 @@
 I'm Fedor Ivanenko, an independent AI engineer
 
-I design and build AI-native tools with complex UI/UX from early concepts to production
+I build AI agents and infrastructure for them
 I also like to build websites and any cool UI you might need
 
 f@fedor.studio
-
-I also founder at nazare.engineering
-— I'm building AI agent harness that makes decisions you can trust
-
 f@nazare.engineering
