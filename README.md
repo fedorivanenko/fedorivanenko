@@ -2,6 +2,8 @@ I'm Fedor Ivanenko, an independent AI engineer
 
 I build AI agents and infrastructure for them
 
+Currently building [supergranular](https://github.com/nazare-engineering/supergranular), a TS/Blood framework for building intelligent software
+
 I also like to build websites and any cool UI you might need
 
 f@fedor.studio
