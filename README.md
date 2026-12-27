@@ -10,6 +10,7 @@ f@nazare.engineering
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+[![Blood](https://img.shields.io/badge/Blood-DC1F3A?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjI3MiAyODIgNDgwIDQ4MCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTQ5NC43NSAzMDcuMzdBMjAgMjAgMCAwIDEgNTI5LjI1IDMwNy4zN0w2NDguMjQgNTA5Ljk5QTE1OCAxNTggMCAxIDEgMzc1Ljc2IDUwOS45OVoiLz48L3N2Zz4%3D)](https://blood-lang.org/)
 
 ![Vercel AI SDK](https://img.shields.io/badge/Vercel_AI_SDK-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
